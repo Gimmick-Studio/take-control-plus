@@ -1,5 +1,3 @@
-# Gimmick Studio
+# Take Control+
 
-Sito delle app di Gimmick Studio (GitHub Pages).
-
-- `takecontrol/` — Take Control+: home, informativa sulla privacy e download del programma per computer.
+Sito di Take Control+ (Gimmick Studio), pubblicato con GitHub Pages: home, informativa sulla privacy e download del programma per computer.
