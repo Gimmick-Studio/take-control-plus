@@ -30,3 +30,4 @@ footer{margin-top:48px;font-size:14px;color:var(--mut)}ul{padding-left:20px}
 .btn:hover{filter:brightness(1.08)}.small{font-size:14px}
 @media(max-width:480px){.hero{gap:16px}}
 .feat p.note{font-size:14px;font-style:italic;margin-top:10px}html{scroll-behavior:smooth}
+.pro{display:inline-block;padding:1px 8px;border-radius:999px;background:var(--acc);color:#fff;font:700 12px/1.6 system-ui,sans-serif;vertical-align:middle}
